@@ -1,0 +1,1 @@
+Reference copies, not standalone. Main adaptive logic: Source_Code/GUI/static/challenge.js (resetAdaptiveEnvironment, applyAdaptiveEnvironment, adaptiveStep). challenge.html exposes the mode; app.py and session.py support commands; orbitmind.py contains environment logic. Run python run_gui.py from project root and select Adaptive Environment. Original files remain unchanged.

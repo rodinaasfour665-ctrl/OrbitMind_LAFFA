@@ -1,0 +1,25 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated demonstration replays
+/replays/
+/replay.json
+/walkthrough.json
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Optional browser-test dependencies
+node_modules/
+
+
+*.pyc
+*.mp4
+*.zip
+Final_Report.pdf
+
