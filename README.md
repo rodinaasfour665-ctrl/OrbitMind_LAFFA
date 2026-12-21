@@ -16,7 +16,8 @@ OrbitMind AI is an interactive space simulation where a satellite learns to mana
 
 ## System Architecture
 
-![OrbitMind AI system architecture](docs/system-architecture.webp)
+![OrbitMind AI system architecture](docs/system-architecture.png)
+
 This diagram shows how the Mission Control UI, FastAPI backend, RL agents, training modules, and the satellite mission simulation environment are connected.
 
 ## Intelligence & Features
